@@ -6,7 +6,7 @@ function Additional() {
                 <div class="grid2additional">
                 <div>
                     <h2>Languages</h2>
-                        <p><b>Portuguese:</b>Native (C2)</p>
+                        <p><b>Portuguese:</b> Native (C2)</p>
                         <p><b>English:</b> Advanced (C1)</p> 
                         <p><b>Spanish:</b> Advanced (C1)</p> 
                         <p><b>Catalan:</b> Basic (A2)</p> 

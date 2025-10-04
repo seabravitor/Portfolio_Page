@@ -21,7 +21,7 @@ function SoftSkills() {
             <div>
                 <img src={handShake} alt="problemsolver"/>
                 <h3>Problem Solver</h3>
-                <p>Creative and decision maker with professional experiences in business.</p>
+                <p>Creative and decision maker with professional experiences in business and agile enviroments.</p>
             </div>
             <div>
                 <img src={recycleIcon} alt="adaptive"/>

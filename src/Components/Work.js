@@ -2,18 +2,68 @@ import '../App.css';
 import propague from '../Assets/docsync.png'
 import restoque from '../Assets/restoque.png'
 import moreappLogo from '../Assets/moreapppng.png'
+import weekndr from '../Assets/Weekndr.png'
+import dpivot from '../Assets/DPIVOT.png'
 import transperfect from '../Assets/transperfect.png'
 
 function Work() {
     return (            
         <div class="work" id='work'>
+        <h1>RELEVANT WORK EXPERIENCE</h1>
+        <div class="weekndr">
+            <div class="text">
+                <img src={weekndr} alt="Logo Weekndr"/>
+                <h2>Product Manager</h2>
+                <p><b>Barcelona, Spain <br></br> (May 2025 - Sep 2025)</b></p>
+                <p>WEEKNDR is a creative agency, combining social media management with a source of raw and authentic news of the entertainment industry. WEEKNDR is currently evolving from an agency into a multi-product platform.
+                <br></br>
+                <br></br>
+                As a Product Manager, I'm helped shaping this transition by designing and testing new digital experiences that support and expand the business model preparing the company to pitch and chase for investment. I contributed leading the development of:
+                <br></br>
+                <br></br>
+                - A portfolio-driven website showcasing our brand and client work
+                <br></br>
+                - A product foundation to support future channels and monetization paths
+                <br></br>
+                - User-focused experimentation to guide strategy and execution
+                <br></br>
+                - Best practices across design and development
+                <br></br>
+                <br></br>
+                <b>Tools: Pipefy, Notion, WordPress, Google Ads, VSCode, Expo Go, iOS SDK</b>
+                </p>
+            </div>
+        </div>
+
+        <div class="dpivot">
+            <div class="text">
+                <img src={dpivot} alt="Logo Dpivot"/>
+                <h2>Consultant Partner</h2>
+                <p><b>Curitiba, Brazil (REMOTE)<br></br>(Jan 25 - Current)</b></p>
+                <p>Dpivot is a consultancy firm based in Brazil specialized in change management, business growth, operational excellence, and technology implementation. The team is composed of professionals from diverse backgrounds and areas of expertise.
+                <br></br>
+                <br></br>
+                Dpivot was born in a time when technology is disrupting every industry, and while AI gets most of the spotlight, we believe real change starts and ends with people. Our approach places people and culture at the center of transformation, because technology is just a tool - without people, there is no growth, no adoption, and no lasting excellence.
+                <br></br>
+                <br></br>
+                As a Partner, I contribute to the strategic direction and have flexibility selecting the projects.
+                <br></br>
+                <br></br>
+                As a Consultant, I contribute in analyzing areas for improvement, proposing the adoption of systems or processes to sustain the implementation of new technologies, such as Agile methodologies.
+                </p>
+            </div>
+        </div>
+
 
         <div class="transperfect">
             <div class="text">
-                <img src={transperfect} alt="Logo Propague Doc Sync"/>
-                <h2>Product Manager - Project Director</h2>
-                <p><b>Barcelona, Spain <br></br> (October 2021 - moment)</b></p>
-                <p>Project Director is a Translation Management System (TMS) utilized by industry leaders across various countries. Some of my daily tasks include:
+                <img src={transperfect} alt="Logo Transperfect"/>
+                <h2>Product Manager</h2>
+                <p><b>Barcelona, Spain <br></br> (October 2021 - Mar 2025)</b></p>
+                <p>GlobaLink Enterpise is a B2B Software know as Translation Management System (TMS) utilized by industry leaders across various countries.
+                <br></br>
+                <br></br>
+                I have Led a B2B product design and infrastructure relaunch, with a 40% increase in dev velocity while reducing tech debt by 20%. Conducted client migration and assisted in 10+ six-figure new enterprise deals. Some of my daily tasks included:
                 <br></br>
                 <br></br>
                 - Defining the product strategy and roadmap
@@ -27,9 +77,6 @@ function Work() {
                 - Conducting regular competitive analysis for our products
                 <br></br>
                 - Leading the QA effort to ensure the high quality of our products
-                <br></br>
-                <br></br>
-                I have Led a B2B product design and infrastructure relaunch, with a 40% increase in dev velocity while reducing tech debt by 20%. Conducted client migration and assisted in 10+ six-figure new enterprise deals.
                 <br></br>
                 <br></br>
                 <b>Jira • Confluence • Figma • Jenkins • TestRail • Postman • Sumo • Rundeck</b></p>

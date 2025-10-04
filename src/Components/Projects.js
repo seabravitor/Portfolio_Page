@@ -1,4 +1,6 @@
 import '../App.css';
+import weekndr from '../Assets/weekndr site.png'
+import checkin from '../Assets/checkin.png'
 import blogcomputer from '../Assets/blogcomputer.png';
 import calculadoraphone from '../Assets/calculadoraphone.png';
 import videowavesappgif from '../Assets/wavesapp_video.gif';
@@ -8,6 +10,36 @@ import phytongame from '../Assets/phytongame.png'
 function Projects() {
     return (            
     <div class="projects" id='projects'>
+            
+            <div>
+                <div class="grid2projects" >
+                    <img src={weekndr} alt="weekndr"/>
+                    <div>
+                        <h2>WEEKNDR.TV - Live Website</h2>
+                        <p><b>Web Solution</b></p>
+                        <p>Development of the live website for the WEEKNDR Company.</p>
+                        <br></br> 
+                        <p><b>Tools:</b> WordPress</p>
+                        <p><a href="https://weekndr.tv/?i=1"><button>Live Website</button></a></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="checkinapp">
+                <div class="grid2projects" >
+                    <div>
+                        <h2>QR Class Check-in - Mobile Application</h2>
+                        <p><b>Android and iOS (not available for download)</b></p>
+                        <p>This application was designed to address the needs of freelance teachers and small studios in managing student attendance and gaining better visibility into their operations and finances.</p>
+                        <p>The project reached its MVP stage, providing a functional system for class management and credit tracking but development is currently on pause.</p>
+                        <br></br>
+                        <p><b>Framework:</b> React Native</p>
+                        <p><a href="https://github.com/seabravitor/wallet-checkin-app"><button>View Code</button></a></p>
+                    </div>
+                    <img src={checkin} alt="check-in-app"/>
+                </div>
+            </div>
+            
             <div class="moreappacad">
                 <div class="grid2projects" >
                     <img src={moreapp} alt="moreapp"/>
@@ -53,8 +85,7 @@ function Projects() {
                         <p>This project was developed as a final project for a Full-Stack Javascript and React Bootcamp hosted by Barcelona Code School.</p>
                         <p><b>Framework:</b> React and Express.js</p>
                         <p><b>Programming languages:</b> Javascript, HTML, CSS, Node.js</p>
-                        <p><a href="https://project-blog-client.herokuapp.com/"><button>Live Website</button>
-                        <button href="https://github.com/seabravitor/BootCampProjects_Blog_Client">View Code</button></a></p>
+                        <p><a href="https://github.com/seabravitor/BootCampProjects_Blog_Client"><button>View Code</button></a></p>
                     </div>
                 </div>
             </div>
