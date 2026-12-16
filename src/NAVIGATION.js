@@ -1,39 +1,18 @@
 import React from "react";
-import { Link, withRouter } from "react-router-dom";
+import { NavLink, withRouter } from "react-router-dom";
 
-function Navigation(props) {
-
+function Navigation() {
   return (
-      <div className="topbar">
-              <h2>Vitor Seabra</h2>
-              <nav>
-                      <ul>
-                      <li
-                      >
-                        <Link class="nav-link" to="/">
-                          Me
-                        </Link>
-                      </li>
-                      <li
-                      >
-                        <Link to="/">
-                        </Link>
-                      </li>
-                      <li
-                      >
-                        <Link class="nav-link" to="/resume">
-                          Resume
-                        </Link>
-                      </li>
-                      <li
-                      >
-                        <Link class="nav-link" to="/projects">
-                          Projects
-                        </Link>
-                      </li>
-                    </ul>
-              </nav>
-      </div>
+    <div className="topbar">
+      <h2>Vitor Seabra Sansão</h2>
+      <nav>
+        <ul>
+          <li><NavLink exact className="nav-link" activeClassName="active" to="/">Me</NavLink></li>
+          <li><NavLink exact className="nav-link" activeClassName="active" to="/resume">Curriculum</NavLink></li>
+          <li><NavLink exact className="nav-link" activeClassName="active" to="/projects">Projects</NavLink></li>
+        </ul>
+      </nav>
+    </div>
   );
 }
 

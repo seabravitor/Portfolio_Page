@@ -10,7 +10,7 @@ function SoftSkills() {
         <div class="grid4soft">
              <div>
                 <img src={techpass} alt="techpass"/>
-                <h3>Tech Passionated</h3>
+                <h3>Tech Passionate</h3>
                 <p>Enthusiastic about new technologies. Always seeking to learn and be up to date with market trends.</p>
             </div>
             <div>
@@ -21,7 +21,7 @@ function SoftSkills() {
             <div>
                 <img src={handShake} alt="problemsolver"/>
                 <h3>Problem Solver</h3>
-                <p>Creative and decision maker with professional experiences in business and agile enviroments.</p>
+                <p>Creative and decision maker with professional experiences in business and agile environments.</p>
             </div>
             <div>
                 <img src={recycleIcon} alt="adaptive"/>

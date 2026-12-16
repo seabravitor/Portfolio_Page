@@ -13,7 +13,7 @@ function ABOUT() {
                                         
                     <p>Originally from Brazil and currently based in Spain, my background combines business and technology. I hold a degree in Business Administration and a 2:1 honors Master's in Digital Transformation Leadership. Most recently, I attended a Full-Stack JavaScript Bootcamp to enhance my tech skills.</p>                    
                     
-                    <p>I’ve tackled challenges across Advertising, Retail, and SaaS, bringing over 6 years of experience in digital products, as business developer and product manager. My focus is on collaborating with cross-functional teams to design and deploy solutions, run A/B tests, and implement go-to-market strategies.</p>
+                    <p>I’ve tackled challenges across Advertising, Retail, SaaS, Localization, Real Estate, and Fintech, bringing 8 years of experience in digital products as a business developer, product manager, and technical product owner. My focus is on collaborating with cross-functional teams to design and deploy solutions, run A/B tests, and implement go-to-market strategies.</p>
                                         
                     <p>With a blend of analytical thinking, empathy, and relentless curiosity, I’m passionate about leveraging technology to build businesses that are not just scalable but also sustainable and meaningful.</p>
                     

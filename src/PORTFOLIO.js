@@ -8,7 +8,7 @@ function PORTFOLIO() {
     return (
     <div>
         <Projects/>
-        <DevSkills/>
+        {/* <DevSkills/> */}
     </div>
     )
 }

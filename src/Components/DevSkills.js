@@ -15,10 +15,13 @@ function DevSkills() {
                                 <div class="shapewhite"></div>
                                 <p><button>HTML</button>
                                 <button>CSS</button></p>
-                                <p><button>Javascript</button></p>
-                                <p><button>Typescript</button></p>
-                                <p><button>React.js</button></p>
-                                <p><button>API</button></p>
+                                <button>Javascript</button>
+                                <button>Typescript</button>
+                                <button>React.js</button>
+                                <button>API</button>
+                                <button>SQL</button>
+                                <button>LLM models</button>
+                                <button>AI Agents</button>
                             </div>
                             <div>
                                 <h2><b>Academic Experience</b></h2>
@@ -27,18 +30,9 @@ function DevSkills() {
                                 <div class="shapewhite"></div>
                                 <div class="shapewhite"></div>
                                 <p><button>React Native</button></p>
-                                <p><button>Express.js</button></p>
-                                <p><button>Node.js</button></p>
-                                <p><button>MongoDB</button></p>
-                            </div>
-                            <div>
-                                <h2><b>Short Courses</b></h2>
-                                <div class="shapecolor"></div>
-                                <div class="shapewhite"></div>
-                                <div class="shapewhite"></div>
-                                <div class="shapewhite"></div>
-                                <p><button>Phyton</button></p>
-                                <p><button>Blockchain</button></p>
+                                <button>Express.js</button>
+                                <button>Node.js</button>
+                                <button>MongoDB</button>
                             </div>
                         </div>
                 </div>

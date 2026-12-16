@@ -5,20 +5,43 @@ import moreappLogo from '../Assets/moreapppng.png'
 import weekndr from '../Assets/Weekndr.png'
 import dpivot from '../Assets/DPIVOT.png'
 import transperfect from '../Assets/transperfect.png'
+import equito from '../Assets/equito.jpg'
+
 
 function Work() {
     return (            
         <div class="work" id='work'>
-        <h1>RELEVANT WORK EXPERIENCE</h1>
+        <h1>WORK EXPERIENCE</h1>
+        <div class="equito">
+            <div class="text">
+            <img src={equito} alt="Logo Equito"/>
+                <h2>EQUITO</h2>
+                <h3>Technical Product Owner</h3>
+                <p><b>Equito - Barcelona, Spain <br></br> (Dec 2025 - Current)</b></p>
+                <p>Equito is a fintech real-estate investment platform (300K+ downloads, €42M AUM, 160+ properties). I own the product strategy across the B2C investment app and the internal operations platform.
+                <br></br>
+                <br></br>
+                - Cut 4 third-party tools by developing native solutions, reducing technical debt, integration dependency, and costs by €10K+/month (including an in-house ERP migration without external consultancy costs)
+                <br></br>
+                - Assisted in the discovery-to-delivery of features that unlocked €150K in monthly recurring investment (MRR) volume
+                <br></br>
+                - Own 5 products while working hands-on in the build: prototyping UX/UI in Figma, contributing code, building AI agents, and running QA alongside engineering
+                </p>
+                <p class="results"><b>Results:</b> €10K+/month saved • 4 third-party tools replaced • €150K monthly recurring investment (MRR) volume unlocked</p>
+                <p><b>Tools: Jira, Confluence, Asana, Mixpanel, GitHub, Figma, Lovable, Claude Cowork, Claude Code, Firebase, GCP</b></p>
+            </div>
+        </div>
+
         <div class="weekndr">
             <div class="text">
                 <img src={weekndr} alt="Logo Weekndr"/>
-                <h2>Product Manager</h2>
+                <h2>WEEKNDR</h2>
+                <h3>Product Manager</h3>
                 <p><b>Barcelona, Spain <br></br> (May 2025 - Sep 2025)</b></p>
-                <p>WEEKNDR is a creative agency, combining social media management with a source of raw and authentic news of the entertainment industry. WEEKNDR is currently evolving from an agency into a multi-product platform.
+                <p>WEEKNDR is a creative agency, combining social media management with a source of raw and authentic news of the entertainment industry. WEEKNDR is evolving from an agency into a multi-product platform.
                 <br></br>
                 <br></br>
-                As a Product Manager, I'm helped shaping this transition by designing and testing new digital experiences that support and expand the business model preparing the company to pitch and chase for investment. I contributed leading the development of:
+                As a Product Manager, I helped shape this transition by designing and testing new digital experiences that support and expand the business model, preparing the company to pitch for investment. I led the development of:
                 <br></br>
                 <br></br>
                 - A portfolio-driven website showcasing our brand and client work
@@ -29,16 +52,18 @@ function Work() {
                 <br></br>
                 - Best practices across design and development
                 <br></br>
-                <br></br>
-                <b>Tools: Pipefy, Notion, WordPress, Google Ads, VSCode, Expo Go, iOS SDK</b>
+                - An AI-driven content-creation agent
                 </p>
+                <p class="results"><b>Results:</b> AI-driven content-creation agent shipped • new monetization channels identified</p>
+                <p><b>Tools: Pipefy, Notion, WordPress, Google Ads, VSCode, Expo Go, iOS SDK</b></p>
             </div>
         </div>
 
         <div class="dpivot">
             <div class="text">
                 <img src={dpivot} alt="Logo Dpivot"/>
-                <h2>Consultant Partner</h2>
+                <h2>DPIVOT</h2>
+                <h3>Consultant Partner</h3>
                 <p><b>Curitiba, Brazil (REMOTE)<br></br>(Jan 25 - Current)</b></p>
                 <p>Dpivot is a consultancy firm based in Brazil specialized in change management, business growth, operational excellence, and technology implementation. The team is composed of professionals from diverse backgrounds and areas of expertise.
                 <br></br>
@@ -58,28 +83,27 @@ function Work() {
         <div class="transperfect">
             <div class="text">
                 <img src={transperfect} alt="Logo Transperfect"/>
-                <h2>Product Manager</h2>
+                <h2>TRANSPERFECT</h2>
+                <h3>Product Manager</h3>
                 <p><b>Barcelona, Spain <br></br> (October 2021 - Mar 2025)</b></p>
-                <p>GlobaLink Enterpise is a B2B Software know as Translation Management System (TMS) utilized by industry leaders across various countries.
+                <p>GlobalLink Enterprise is a B2B Translation Management System (TMS) used by industry leaders across various countries.
                 <br></br>
                 <br></br>
-                I have Led a B2B product design and infrastructure relaunch, with a 40% increase in dev velocity while reducing tech debt by 20%. Conducted client migration and assisted in 10+ six-figure new enterprise deals. Some of my daily tasks included:
+                I led the product design and infrastructure relaunch of this B2B product, managing staff across multiple continents, with a 40% increase in dev velocity while reducing tech debt by 20%. Highlights:
                 <br></br>
                 <br></br>
-                - Defining the product strategy and roadmap
+                - Contributed to the redesign of key UI flows, using user shadowing sessions to create a more seamless experience
                 <br></br>
-                - Engaging with stakeholders
+                - Contributed to the migration from a monolithic architecture to microservices, improving scalability and reducing release downtime
                 <br></br>
-                - Collaborating with the UX/UI team from discovery to delivery
+                - Supported 10+ six-figure enterprise deals for Fortune 500 clients across automotive, luxury, and technology sectors
                 <br></br>
-                - Assisting in overseeing product development efforts with software engineers
+                - Conducted client migration to the relaunched product
                 <br></br>
-                - Conducting regular competitive analysis for our products
-                <br></br>
-                - Leading the QA effort to ensure the high quality of our products
-                <br></br>
-                <br></br>
-                <b>Jira • Confluence • Figma • Jenkins • TestRail • Postman • Sumo • Rundeck</b></p>
+                - Defined the product strategy and roadmap, engaged stakeholders, conducted competitive analysis, and led the QA effort
+                </p>
+                <p class="results"><b>Results:</b> +40% dev velocity • -20% tech debt • 10+ six-figure enterprise deals supported</p>
+                <p><b>Jira • Confluence • Figma • Jenkins • TestRail • Postman • Sumo • Rundeck</b></p>
             </div>
         </div>
 
@@ -87,21 +111,16 @@ function Work() {
             <div class="text">
                             <div>
                                 <a href="https://moreapp.com/en/"><img class="moreappicon" src={moreappLogo} alt=""/></a>
-                                <div class='grid3moreapp'>
+                                <h2>MOREAPP</h2>
+                                <div class='grid2moreapp'>
                                     <div>
-                                        <h2>Jr. Front-End Developer</h2>
-                                        <p><b>Barcelona, Spain <br></br>(May 2021 - August 2021</b>)</p>
-                                        <p>Temporary role gaining hands-on experience with front-end engineering tasks in React Native, creating minor components and contributing to two production releases.</p>
-                                        <p><b>Jira • BitBucket • IntelliJ • StoryBook • Figma • Google Cloud Platform</b></p>
-                                    </div>
-                                    <div>
-                                        <h2>Business Developer</h2>
+                                        <h3>Business Developer</h3>
                                         <p><b>Barcelona, Spain <br></br>(September 19 - May 21)</b></p>
                                         <p>Led a small team to develop marketing strategies, increasing registered leads by 120% resulting in over 80 paid new clients, 2k+ freemium users. Assisted in the product migration from credit-based to subscription model.</p>
                                         <p><b>Jira • Confluence • MongoDB • Google Data Studio • Google Ads • Instapage • Freshworks • Stripe</b></p>
                                     </div>
                                     <div>
-                                        <h2>Product Specialist</h2>
+                                        <h3>Product Specialist</h3>
                                         <p><b>Barcelona, Spain<br></br>(May 19 - September 21)</b></p>
                                         <p>Conducted product demos for new leads and assisted in setting up over 30 new clients. Provided first-line support in Portuguese, Spanish, and English, resulting in key insights for product development and growth.</p>
                                         <p><b>Jira • Confluence • Freshsales • Freshdesk • Freshchat</b></p>
@@ -114,6 +133,7 @@ function Work() {
                 <div class="propague">
                 <div class="text">
                 <a href="https://docsync.com.br/"><img src={propague} alt="Logo Propague Doc Sync"/></a>
+                    <h2>DOC.SYNC</h2>
                     <div class='grid2propague'>
                         <div>
                             <h2>Assistant of Production</h2>

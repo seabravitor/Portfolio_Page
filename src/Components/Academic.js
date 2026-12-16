@@ -10,12 +10,12 @@ function Academic() {
                     <p>IBM Academy<br></br>Online (2025)</p>
                 </div>
                 <p class="box2">
-                A 4 months online course to learn about AI Product Management, where I was exposed to theory and pratical exercises in order to lead the development, testing, and launch of AI-powered products using product management practices and generative AI tools.<br></br>
+                A 4 months online course to learn about AI Product Management, where I was exposed to theory and practical exercises in order to lead the development, testing, and launch of AI-powered products using product management practices and generative AI tools.<br></br>
                 <br></br>
                 <br></br>
                 <br></br>
                 <b>
-                • AI Product Lifecycle
+                AI Product Lifecycle
                 • Prompt Engineering
                 • Generative AI models
                 • Product Strategy and User Analysis
@@ -61,7 +61,7 @@ function Academic() {
                 • Agile Methodologies</b></p>
                 <div class="box">
                     <h2>Bachelor Degree - Business Administration </h2>
-                    <p>Universidade do Sul de Santa Catarina<br></br>Florianópolis, Brazi (Mar 14/Mar 18)</p>
+                    <p>Universidade do Sul de Santa Catarina<br></br>Florianópolis, Brazil (Mar 14/Mar 18)</p>
                 </div>
                 <p class="box2">A bachelor's degree program focused on building foundational knowledge across key business areas—marketing, finance, accounting, human resources, and operations—to support effective business management.
                 <br></br> 
