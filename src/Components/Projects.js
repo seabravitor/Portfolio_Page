@@ -66,7 +66,7 @@ function Projects() {
                         <p><b>Android and iOS (not available for download)</b></p>
                         <p>Application developed as mobile final project for the React native part of the Full-Stack Bootcamp.</p>
                         <p>With Ripple Waves Forecast application you can find out how are the weather and the waves on your current location or any other city in the world.</p>
-                        <p>For the location I have used a Google Places API (https://developers.google.com/maps/documentation/places/web-service/search) and to the wather forecast from the StormGlass API (https://stormglass.io/).</p>
+                        <p>For the location I have used a Google Places API (https://developers.google.com/maps/documentation/places/web-service/search) and to the weather forecast from the StormGlass API (https://stormglass.io/).</p>
                         <br></br> 
                         <p><b>Framework:</b> React Native</p>
                         <p><a href="https://github.com/seabravitor/BootCampProjects_WavesForecastApp_ReactNative"><button>View Code</button></a></p>
@@ -109,10 +109,10 @@ function Projects() {
                 <div class="grid2projects" >
                 <img src={phytongame} alt="phytongame"/>
                     <div>
-                        <h2>Phyton (100 exercises)</h2>
-                        <p>This is a compilation of exercises made for an introduction to phyton certification</p>
-                        <p>In this compilation you will find several logical exercises, use of several phtyon librariess for exercises involving user interactions, such as AI reproduction and games like: Cassino, Paper Scissor and Rock, Magic, etc.. </p>
-                        <p><b>Programming languages:</b> Phyton</p>
+                        <h2>Python (100 exercises)</h2>
+                        <p>This is a compilation of exercises made for an introduction to Python certification</p>
+                        <p>In this compilation you will find several logical exercises, use of several Python libraries for exercises involving user interactions, such as AI reproduction and games like: Cassino, Paper Scissor and Rock, Magic, etc.. </p>
+                        <p><b>Programming languages:</b> Python</p>
                         <p><a href="https://github.com/seabravitor/Phyton_100_Exercises"><button>View Code</button></a></p>
                     </div>
                 </div>
