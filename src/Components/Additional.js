@@ -22,7 +22,7 @@ const skills = [
 function Additional() {
     return (
         <div className="additional" id="additional">
-            <h1>SKILLS &amp; EXPERTISE</h1>
+            {/* <h1>SKILLS &amp; EXPERTISE</h1> */}
             <div className="languages">
                 <h2>Languages</h2>
                 <div className="languages-list">

@@ -98,9 +98,9 @@ function Intro() {
       <h3>Full-Stack JavaScript Bootcamp Graduate</h3>
       </div>
       <p></p>
-      <a href="https://github.com/seabravitor" target="_blank" rel="noopener noreferrer"><img src={github} title="Github" alt="github_vitor_seabra" /></a>
-      <a href="https://www.linkedin.com/in/vitorseabrasansao/" target="_blank" rel="noopener noreferrer"><img src={linkedin} title="Linkedin" alt="linkedin_vitor_seabra" /></a>
       <a href={curriculo} download="CV_Vitor_Seabra_Sansao_PM_PO.pdf" target="_blank" rel="noopener noreferrer"><img src={curriculo_vitae} title="Download CV" alt="curriculo_vitor_seabra" /></a>
+      <a href="https://www.linkedin.com/in/vitorseabrasansao/" target="_blank" rel="noopener noreferrer"><img src={linkedin} title="Linkedin" alt="linkedin_vitor_seabra" /></a>
+      <a href="https://github.com/seabravitor" target="_blank" rel="noopener noreferrer"><img src={github} title="Github" alt="github_vitor_seabra" /></a>
       <a href="https://www.credly.com/badges/d5d5cb3b-cde5-4ca9-b796-f9ff8e1b6f9f/public_url" target="_blank" rel="noopener noreferrer"><img src={PSPO} title="Product Owner - Scrum certification" alt="credly_PSPO_vitor_seabra" /></a>
     </div>
   );

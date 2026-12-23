@@ -11,7 +11,7 @@ import equito from '../Assets/equito.jpg'
 function Work() {
     return (            
         <div class="work" id='work'>
-        <h1>WORK EXPERIENCE</h1>
+        {/* <h1>WORK EXPERIENCE</h1> */}
         <div class="equito">
             <div class="text">
                 <img src={equito} alt="Logo Equito"/>
