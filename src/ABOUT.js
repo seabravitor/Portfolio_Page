@@ -15,12 +15,11 @@ function ABOUT() {
                 <div className="about-content">
 
                     <div className="about-heading">
-                        <h1>Hola, I'm Vitor.</h1>
-                        <h2>I turn ideas into products and products into real-world impact.</h2>
+                        <h1>Welcome :)</h1>
                     </div>
 
                     <p>
-                        I'm a Product Manager and hands-on builder with 8 years
+                        I'm Vitor, a Product Manager and hands-on builder with 8 years
                         of experience across <b>fintech, real estate, localization
                         and creative industries</b>.
                     </p>
