@@ -1,5 +1,5 @@
 import './App.css';
-import SoftSkills from './Components/SoftSkills';
+// import SoftSkills from './Components/SoftSkills';
 import CurriculumTabs from './Components/CurriculumTabs';
 
 
